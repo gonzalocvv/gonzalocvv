@@ -36,24 +36,8 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-<h3 align="center">⚽ Side project: CambiaLa</h3>
+<h3 align="center">📂 What I'm working on</h3>
 <p align="center">
-  <a href="https://cambiala.uy"><b>cambiala.uy</b></a> — a sticker-swap platform for the FIFA World Cup 2026 album, live in Uruguay 🇺🇾<br>
-  Load your album and get matched with nearby collectors who have what you need — and need what you have.
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/PostgreSQL%20·%20Prisma-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Supabase%20Auth-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/CI%20test%20gate-2EA44F?style=flat-square&logo=githubactions&logoColor=white" alt="CI test gate">
-</p>
-<p align="center">
-  <img src="assets/cambiala-hero.png" alt="CambiaLa — matching screen" width="720">
-</p>
-<p align="center">
-  Layered architecture (Presentation → Service → Repository → Domain), with the matching engine<br>
-  kept as a pure, fully-tested module. OTP + Google OAuth sign-in, transactional email,<br>
-  and a test suite wired into CI as a merge gate.<br>
-  <sub>Built solo. Source is private during beta — happy to walk through the architecture.</sub>
+  My repositories here are public — course projects, personal builds and client work<br>
+  where you can follow how things are progressing.
 </p>
